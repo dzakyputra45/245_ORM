@@ -17,3 +17,6 @@ db.sequelize.sync()
             console.log('Server Started');
         })
     })
+    .catch((err) => {
+        console.log(err);
+    })
